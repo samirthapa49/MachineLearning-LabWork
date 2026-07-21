@@ -1,0 +1,16 @@
+household_id,district,family_size,monthly_income_npr,education_level,wealth_index,water_source,has_electricity,interview_date,wealth_category,cluster,schools_count,literacy_rate,avg_student_teacher_ratio,has_hospital,road_density,electrification_rate
+1,Kathmandu,5.0,45000.0,Secondary,2.1,Tap Water,True,2023-01-15,Medium,2,45,85.2,25.1,Yes,0.85,98.5
+2,Bhaktapur,4.0,65750.0,Higher,1.8,Tap Water,True,2023-01-16,Medium,2,23,82.1,28.3,Yes,0.72,95.2
+3,Lalitpur,6.0,38000.0,Secondary,2.3,Tube Well,False,2023-01-17,Medium,0,32,83.5,26.7,Yes,0.68,96.8
+4,Kathmandu,3.0,52000.0,Primary,2.5,Tap Water,True,2023-01-18,Medium,2,45,85.2,25.1,Yes,0.85,98.5
+5,Kaski,7.0,28000.0,Secondary,1.9,Well,True,2023-01-19,Medium,0,28,78.9,31.2,Yes,0.61,89.7
+6,Kathmandu,5.0,65750.0,University,4.2,Tap Water,True,2023-01-20,Very High,1,45,85.2,25.1,Yes,0.85,98.5
+7,Chitwan,4.0,32000.0,Secondary,2.0,River,False,2023-01-21,Medium,2,31,76.8,29.8,Yes,0.58,87.3
+8,Kathmandu,5.0,48000.0,Secondary,2.1,Tap Water,True,2023-01-22,Medium,2,45,85.2,25.1,Yes,0.85,98.5
+9,Makwanpur,6.0,65750.0,Illiterate,1.5,Well,False,2023-02-01,Low,2,18,72.3,35.1,No,0.42,78.9
+10,Kathmandu,7.75,45000.0,Secondary,2.1,Tap Water,True,2023-02-02,Medium,0,45,85.2,25.1,Yes,0.85,98.5
+11,Morang,5.0,42000.0,Middle,2.2,Tap Water,True,2023-02-03,Medium,2,35,74.2,32.5,Yes,0.55,84.2
+12,Sunwari,4.0,38000.0,Primary,2.1,Well,False,2023-02-04,Medium,2,22,70.8,36.2,No,0.38,76.5
+13,Kathmandu,4.0,46000.0,Secondary,2.3,Tap Water,True,2023-02-05,Medium,2,45,85.2,25.1,Yes,0.85,98.5
+14,Kathmandu,4.0,46000.0,Secondary,2.3,Tap Water,True,2023-02-05,Medium,2,45,85.2,25.1,Yes,0.85,98.5
+15,Jhapa,5.0,41000.0,Middle,2.1,Tube Well,True,2023-02-06,Medium,2,38,75.6,30.8,Yes,0.59,86.1
